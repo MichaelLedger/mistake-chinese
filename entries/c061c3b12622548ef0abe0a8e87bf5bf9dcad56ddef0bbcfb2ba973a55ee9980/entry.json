@@ -1,0 +1,37 @@
+{
+  "answerText" : "B",
+  "clips" : [
+    {
+      "file" : "q0.jpg",
+      "ocrText" : "1.下列词语中，加点字读音完全正确的一项是（）\nA.粗犷（kuang）， B.\n（jiao）\n静谧（m1） C.莅临（wei）\nD. 憔悴",
+      "role" : "question"
+    }
+  ],
+  "errorReasons" : [
+
+  ],
+  "grade" : {
+    "id" : "grade.senior.3",
+    "title" : "高中3年级"
+  },
+  "gradeBranch" : "senior-3",
+  "id" : "c061c3b12622548ef0abe0a8e87bf5bf9dcad56ddef0bbcfb2ba973a55ee9980",
+  "proficiency" : {
+    "id" : "proficiency.mastered",
+    "title" : "已掌握"
+  },
+  "providerEmail" : "xdsjsk@icloud.com",
+  "providerNickname" : "MountainX",
+  "questionText" : "1.下列词语中，加点字读音完全正确的一项是（）\nA.粗犷（kuang）， B.\n（jiao）\n静谧（m1） C.莅临（wei）\nD. 憔悴",
+  "repository" : "mistake-chinese",
+  "schemaVersion" : 4,
+  "source" : {
+    "id" : "source.mock",
+    "title" : "模拟卷"
+  },
+  "subject" : {
+    "id" : "subject.chinese",
+    "title" : "语文"
+  },
+  "subjectBranch" : "subject.chinese"
+}
